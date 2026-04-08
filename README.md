@@ -34,3 +34,4 @@ cd frontend && npm run dev
 
 - Frontend: `http://localhost:3000`
 - Backend health check: `http://localhost:5000/health`
+# magnateks-store
